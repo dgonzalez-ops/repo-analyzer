@@ -1,17 +1,23 @@
 {
   "name": "repo-analyzer",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "CLI learning project to practice the Claude API (tool use, structured output, prompt caching, model routing) with the Anthropic TypeScript SDK.",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "tsx src/app.ts",
+    "phase:1-2": "tsx src/phases/phase-1-and-2.ts",
+    "phase:3": "tsx src/phases/phase-3.ts",
+    "phase:4": "tsx src/phases/phase-4.ts",
+    "phase:5": "tsx src/phases/phase-5.ts",
+    "typecheck": "tsc"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "module",
   "devDependencies": {
     "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
   "dependencies": {

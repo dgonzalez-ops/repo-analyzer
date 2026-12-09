@@ -1,1 +1,11 @@
+# Dependencies (reinstalled with `npm install`)
+node_modules/
+
+# Local environment variables: they contain secrets
 .env
+.env.*
+!.env.example
+
+# Build output and logs
+dist/
+*.log
